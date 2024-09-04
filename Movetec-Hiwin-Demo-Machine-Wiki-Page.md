@@ -19,15 +19,16 @@ Welcome to the Movetec Hiwin demo machine wiki page!
 # Movetec Hiwin Demo Machine Intro <a name="introduction"></a>
 The Movetec Hiwin demo machine is shown in the image below. The application in the demo is to utilize the Hiwin Scara Robot to pick up and drop a golf ball from and to Hiwin E2 linear motors cooperatively. This instruction is to let people know the basic operation of the machine which can also be found on our wiki page.
 
-![Figure 1. Movetech Hiwin Demo Machine](https://github.com/KaptasOy/hiwin-movetec-fair/assets/139103050/fe7e088b-3305-4030-bc91-d4305cdbe552)
+![Figure 1. Movetech Hiwin Demo Machine](https://github.com/user-attachments/assets/ab8e8396-fb20-4f57-8411-f4af428f935)
+
 
 # Component Manufacturers <a name="components"></a>
 The machine is assembled and programmed at [Kaptas Oy](https://kaptas.fi/).
 
-![image](https://github.com/user-attachments/assets/8056cbe3-6eed-47fa-a658-78555213c4ec)
+![image](https://github.com/user-attachments/assets/5bc7fef2-b2f8-48a0-9363-a83ec784fe17)
 
 Here is the list of the primary component manufacturers.
-![image](https://github.com/user-attachments/assets/64afe427-94ce-4e70-a232-4fb421397212)
+![image](https://github.com/user-attachments/assets/cdc736b5-1b78-42e0-8d42-9edcbc8ed240)
 
 # Materials <a name="materials"></a>
 ## Hardware  <a name="hardware"></a>
@@ -49,17 +50,17 @@ The software, Thunder, for Hiwin E2 can be found [here](https://www.hiwin.de/en/
 Some learning videos can be found in the [Youtube playlist](https://www.youtube.com/@hiwinsingapore8601/playlists).
 
 # Operation Guide <a name="operation"></a>
-![Button Description](https://github.com/user-attachments/assets/a8240e47-c035-4532-b4b8-164f2389bd53)
+![Button Description](https://github.com/user-attachments/assets/87168696-fcc4-4fff-b038-c583e7fef07d)
 
 ## Start the system <a name="power"></a>
 (No clear indicator here to tell if the robot is ready, so we go with roughly time counting)
 
 Main procedures when you power on the machine and start a program:
 
-![Figure 2. the process to power on the machine and start a program.](https://github.com/user-attachments/assets/7a6a17df-00d1-4557-996f-32ba50a2423f)
+![Figure 2. the process to power on the machine and start a program.](https://github.com/user-attachments/assets/e2f4b158-eaa6-4c08-8474-58ec1d164b15)
 
 1. Make sure the ball is in M1 (Note: not necessarily when restart the problem after the power is already on);
-![image](https://github.com/user-attachments/assets/e3bf5ae2-87e3-4868-b0d0-6f7f49041afb)
+![image](https://github.com/user-attachments/assets/cea1c8e0-2b7c-427b-9f73-ae4ec15344a8)
 2. Switch the power on, make sure all the gates are properly closed and locked;
 3. Wait for around 1 min 50 seconds for the Hiwin Scara robot controller to be ready;
 4 Release all the emergency stops and click reset button (this will take around 50 seconds if there are errors).
@@ -78,7 +79,7 @@ Press the stop button to terminate the program's execution. Please note that it 
 	
 ## Shutdown the system<a name="shutdown"></a>
 
-![Figure 3. the procedure to shutdown the system](https://github.com/user-attachments/assets/a7cce427-9188-48da-a2cd-7b2c0ae72dab)
+![Figure 3. the procedure to shutdown the system](https://github.com/user-attachments/assets/63cf4ca5-96e2-43f0-b877-7cbfdd175b9b)
 
 1. Press the emergency stop;
 2. Press the controller shutdown button and wait for around 50 seconds;
