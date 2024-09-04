@@ -83,6 +83,7 @@ Press the stop button to terminate the program's execution. Please note that it 
 
 1. Press the emergency stop;
 2. Press the controller shutdown button and wait for around 50 seconds;
+
 (the shutdown button is inside the E2 controller cabin)
 3. Switch power off.
 
