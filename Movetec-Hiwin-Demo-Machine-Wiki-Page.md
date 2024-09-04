@@ -19,7 +19,8 @@ Welcome to the Movetec Hiwin demo machine wiki page!
 # Movetec Hiwin Demo Machine Intro <a name="introduction"></a>
 The Movetec Hiwin demo machine is shown in the image below. The application in the demo is to utilize the Hiwin Scara Robot to pick up and drop a golf ball from and to Hiwin E2 linear motors cooperatively. This instruction is to let people know the basic operation of the machine which can also be found on our wiki page.
 
-![Figure 1. Movetech Hiwin Demo Machine](https://github.com/user-attachments/assets/ab8e8396-fb20-4f57-8411-f4af428f935)
+![Figure 1. Movetech Hiwin Demo Machine](https://github.com/user-attachments/assets/d687ed5a-0443-4400-9d94-4add79eb9151)
+
 
 
 # Component Manufacturers <a name="components"></a>
