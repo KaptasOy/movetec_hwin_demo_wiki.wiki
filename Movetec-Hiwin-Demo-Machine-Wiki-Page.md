@@ -60,7 +60,7 @@ Main procedures when you power on the machine and start a program:
 
 ![Figure 2. the process to power on the machine and start a program.](https://github.com/user-attachments/assets/e2f4b158-eaa6-4c08-8474-58ec1d164b15)
 
-1. Make sure the ball is in M1 (Note: not necessarily when restart the problem after the power is already on);
+1. Make sure the ball is in M1 (Note: not necessarily when restart the program when the machine is already on);
 ![image](https://github.com/user-attachments/assets/cea1c8e0-2b7c-427b-9f73-ae4ec15344a8)
 2. Switch the power on, make sure all the gates are properly closed and locked;
 3. Wait for around 1 min 50 seconds for the Hiwin Scara robot controller to be ready;
@@ -82,6 +82,7 @@ Press the stop button to terminate the program's execution. Please note that it 
 
 ![Figure 3. the procedure to shutdown the system](https://github.com/user-attachments/assets/63cf4ca5-96e2-43f0-b877-7cbfdd175b9b)
 
+Note: Before powering off the machine, please make sure that the ball is stopped at M1.
 1. Press the emergency stop;
 2. Press the controller shutdown button and wait for around 50 seconds;
 (the shutdown button is inside the E2 controller cabin)
